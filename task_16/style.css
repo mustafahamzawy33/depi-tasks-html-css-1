@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.hero {
+  min-height: 100vh;
+  background-image: url("./img/img1.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 40px 60px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0.7)
+  );
+}
+
+.content {
+  width: 480px;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 40px;
+  border-radius: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.badge {
+  margin-bottom: 20px;
+}
+
+.badge span {
+  display: inline-block;
+  width: 12px;
+  height: 4px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+.badge span:nth-child(1) {
+  background: #4efcff;
+}
+.badge span:nth-child(2) {
+  background: #7cff4e;
+}
+.badge span:nth-child(3) {
+  background: #ffe44e;
+}
+.badge span:nth-child(4) {
+  background: #ff4e8a;
+}
+
+.content h1 {
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #dddddd;
+  margin-bottom: 30px;
+}
+
+.content button {
+  background-color: #4efcff;
+  color: #000000;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.cards {
+  margin-top: 60px;
+  position: relative;
+  z-index: 2;
+  font-size: 0;
+}
+
+.card {
+  width: 23%;
+  display: inline-block;
+  vertical-align: top;
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 16px;
+  margin-right: 2%;
+  font-size: 14px;
+}
+
+.card:last-child {
+  margin-right: 0;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cccccc;
+}

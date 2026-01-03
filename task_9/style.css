@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: #b0b9b9;
+  position: relative;
+  overflow: hidden;
+
+}
+
+.title {
+  font-size: 88px;
+  font-weight: 700;
+  font-weight: bold;
+  color: #333;
+  position: absolute;
+  top: 50px;
+  left: 350px;
+  z-index: 10;
+}
+
+.sub-text {
+  font-size: 24px;
+  width: 590px;
+  position: absolute;
+  top: 170px;
+  left: 350px;
+  color: #444;
+  line-height: 24px;
+  z-index: 10;
+}
+
+.my-button {
+  background-color: #333;
+  color: white;
+  font-size: 18px;
+  padding: 14px 30px;
+  border-radius: 20px;
+  border: none;
+  position: absolute;
+  top: 270px;
+  left: 350px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.image-top {
+  width: 420px;
+  height: 400px;
+  position: absolute;
+  top: 0;
+  right: 40px;
+  object-fit: cover;
+  padding-right: 100px;
+}
+
+.image-bottom {
+  width: 400px;
+  height: 390px;
+  position: absolute;
+  bottom: 80px;
+  left: 100px;
+  object-fit: cover;
+  padding-left: 100px;
+}
+
+.white-box {
+  width: 700px;
+  height: 190px;
+  background-color: rgba(255, 255, 255, 0.35);
+  position: absolute;
+  bottom: 40px;
+  right: 100px;
+  border-radius: 150px;
+  z-index: 20;
+  -webkit-border-radius: 150px;
+  -moz-border-radius: 150px;
+  -ms-border-radius: 150px;
+  -o-border-radius: 150px;
+}
+
+.col-1,
+.col-2,
+.col-3 {
+  display: inline-block;
+  width: 150px;
+  margin-top: 45px;
+  vertical-align: top;
+}
+
+.col-1 {
+  margin-left: 110px;
+}
+
+.col-2 {
+  margin-left: 25px;
+}
+
+.col-3 {
+  margin-left: 25px;
+}
+
+.num {
+  font-size: 24px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.line {
+  width: 40px;
+  height: 2px;
+  background-color: #000;
+  margin-bottom: 8px;
+}
+
+.small-text {
+  font-size: 12px;
+  color: #333;
+  line-height: 18px;
+}
+ 
